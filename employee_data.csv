@@ -1,0 +1,17 @@
+
+EmployeeID,Name,Department,Age,Gender,Salary,Experience,JoiningDate
+101,Aarav Sharma,IT,25,Male,45000,2,2023-01-15
+102,Priya Patel,HR,28,Female,50000,4,2021-03-10
+103,Rahul Verma,Finance,32,Male,65000,7,2019-06-20
+104,Neha Singh,IT,26,Female,55000,3,2022-08-12
+105,Arjun Mehta,Marketing,30,Male,60000,5,2020-04-18
+106,Ananya Gupta,HR,27,Female,48000,3,2022-02-25
+107,Karan Shah,IT,35,Male,85000,10,2016-11-05
+108,Sneha Joshi,Finance,29,Female,70000,6,2019-09-14
+109,Vikram Rao,Marketing,31,Male,58000,5,2020-12-01
+110,Isha Desai,IT,24,Female,42000,1,2024-01-10
+111,Aditya Kumar,Finance,33,Male,75000,8,2018-05-22
+112,Riya Kapoor,HR,26,Female,52000,3,2022-07-19
+113,Manish Yadav,Marketing,29,Male,62000,5,2020-10-11
+114,Simran Kaur,IT,28,Female,68000,5,2020-02-17
+115,Dev Malhotra,Finance,36,Male,90000,12,2014-08-30
