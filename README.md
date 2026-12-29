@@ -224,8 +224,3 @@ Completing this final capstone project has been a rewarding experience, and I lo
 
 ---
 
-LinkedIn: [Ansh Singh](https://linkedin.com/in/ansh-singh-974bab348)
-
----
-
-*Developed with Python as part of the Skillnexis 4-Week Python Programming Internship – Week 4 Capstone Project.*
